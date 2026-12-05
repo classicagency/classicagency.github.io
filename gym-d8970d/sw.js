@@ -1,6 +1,6 @@
-/* Офлайн-кэш дневника. Версия 7937f2a9 — меняется при каждой пересборке,
+/* Офлайн-кэш дневника. Версия 1644cf9d — меняется при каждой пересборке,
    поэтому старая копия не залипает после обновления. */
-var CACHE = 'nk-training-7937f2a9';
+var CACHE = 'nk-training-1644cf9d';
 var ASSETS = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (e) {
